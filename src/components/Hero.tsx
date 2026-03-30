@@ -24,14 +24,14 @@ export default function Hero() {
         </div>
 
         <h1 className="text-4xl sm:text-5xl font-bold leading-tight tracking-tight mb-4">
-          Rose Rock
+          Anderson
           <br />
           <span className="text-green-100">Lawn Care</span>
         </h1>
 
         <p className="text-lg text-green-100/80 mb-8 max-w-md mx-auto">
-          Quality mowing, edging, and cleanup you can count on — right here in
-          Rose Rock.
+          Your neighbor in Rose Rock — providing quality mowing, edging, and
+          cleanup you can count on.
         </p>
 
         <a
